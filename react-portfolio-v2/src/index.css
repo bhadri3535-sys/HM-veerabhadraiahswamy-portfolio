@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+  body { @apply bg-white text-slate-700 font-sans antialiased dark:bg-navy-950 dark:text-slate-300; }
+  h1, h2, h3, h4 { @apply font-display text-navy-900 dark:text-white; }
+  :focus-visible { @apply outline outline-[3px] outline-offset-2 outline-cyan-500 rounded-md; }
+  ::selection { @apply bg-cyan-400/40; }
+}
+
+@layer components {
+  .container-page { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .card { @apply rounded-2xl border border-slate-200 bg-white shadow-card dark:border-white/10 dark:bg-navy-900; }
+  .chip { @apply inline-flex items-center rounded-full border border-royal-600/20 bg-royal-600/5 px-3 py-1 text-sm font-medium text-royal-700 dark:border-cyan-400/25 dark:bg-cyan-400/10 dark:text-cyan-300; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 text-base font-semibold transition-colors duration-200; }
+  .btn-primary { @apply btn bg-royal-600 text-white hover:bg-royal-700 dark:bg-cyan-400 dark:text-navy-950 dark:hover:bg-cyan-300; }
+  .btn-outline { @apply btn border border-navy-900/20 text-navy-900 hover:border-royal-600 hover:text-royal-600 dark:border-white/25 dark:text-white dark:hover:border-cyan-400 dark:hover:text-cyan-300; }
+  .btn-ghost { @apply btn text-royal-600 hover:bg-royal-600/10 dark:text-cyan-300 dark:hover:bg-cyan-400/10; }
+  .field { @apply w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-base text-navy-900 placeholder:text-slate-400 dark:border-white/15 dark:bg-navy-950 dark:text-white; }
+}
