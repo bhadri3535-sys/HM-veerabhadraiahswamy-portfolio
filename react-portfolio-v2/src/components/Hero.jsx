@@ -70,15 +70,11 @@ export default function Hero() {
           <div aria-hidden="true" className="absolute -inset-5 animate-spin-slow rounded-full border-2 border-dashed border-cyan-400/60 motion-reduce:animate-none" />
           <div aria-hidden="true" className="absolute -inset-10 rounded-full border border-royal-500/25" />
           <div className="relative animate-floaty motion-reduce:animate-none">
-            <picture>
-              <source srcSet={profile.photo.webp} type="image/webp" />
-              <img
-                src={profile.photo.png}
-                width="720"
-                height="720"
-                alt={`Portrait of ${profile.shortName} in a navy blazer and white shirt`}
-                className="h-auto w-full drop-shadow-[0_24px_40px_rgba(10,31,68,.35)]"
-                fetchpriority="high"
+           <picture>
+             <img
+               src={`${import.meta.env.BASE_URL}profile.jpg`}
+               alt="Profile of H M VeerabhadraiahSwamy"
+               className="w-full h-full object-cover"
               />
             </picture>
           </div>
